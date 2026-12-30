@@ -2,7 +2,7 @@
 
 import { openai } from "@ai-sdk/openai";
 import { convertToModelMessages, generateImage, streamText, toUIMessageStream, type UIMessage } from "ai";
-// import { promptSchema } from "@/schemas/model";
+import { promptSchema } from "@/schemas/model";
 
 export const streamChat = async ({messages} : {messages: UIMessage[]}) => {
     const convertedMessages = await convertToModelMessages(messages);

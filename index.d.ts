@@ -1,6 +1,6 @@
 type ChatTurn = {
     id: string;
-    prompst: string;
+    prompt: string;
     answer: string;
 };
 
@@ -11,7 +11,7 @@ type GeneratedImage = {
 
 type Workspace = {
     turns: Chatturn[];
-    pendin: boolean;
+    pending: boolean;
     image: GeneratedImage | null;
     send: (prompt: string) => Promise<boolean>
 };
